@@ -188,7 +188,7 @@ export const ms: TranslationSchema = {
     // TODO: native review
     title: 'Media Inovasi & Makmal Maya',
     // TODO: native review
-    subtitle: 'Koleksi simulasi interaktif berasaskan pelayar, permainan pendidikan dan aplikasi e-pembelajaran',
+    subtitle: 'Koleksi 9 simulasi interaktif berasaskan pelayar, permainan pendidikan dan aplikasi e-pembelajaran',
     // TODO: native review
     playLab: 'Buka Media',
     // TODO: native review
@@ -209,6 +209,8 @@ export const ms: TranslationSchema = {
     itemAstroM6Desc: 'Pelajaran interaktif menerangkan kelahiran, sifat fizikal, kecerahan, dan kitaran hidup bintang.',
     itemSci2Title: 'Work and Power Virtual Lab (Kerja & Kuasa)',
     itemSci2Desc: 'Makmal fizik maya mensimulasikan kerja mekanikal, kuasa, vektor daya dan pengiraan masa nyata.',
+    itemCelestiaTitle: 'CelestiaLab | Sfera Cakerawala & Sistem Koordinat 3D (Tingkatan 6)',
+    itemCelestiaDesc: 'Aplikasi web simulasi interaktif 3D meneroka sfera cakerawala dan sistem koordinat astronomi untuk Tingkatan 6.',
     itemEngTitle: 'ENGLISH TEP Master - Aplikasi Persediaan Peperiksaan',
     itemEngDesc: 'Aplikasi web interaktif dengan bank soalan dan analitik prestasi untuk persediaan ujian bahasa Inggeris.',
   },

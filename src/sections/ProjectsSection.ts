@@ -14,6 +14,7 @@ export function renderProjectsSection(): string {
     'projects.itemAstroM5Title': t.projects.itemAstroM5Title,
     'projects.itemAstroM6Title': t.projects.itemAstroM6Title,
     'projects.itemSci2Title': t.projects.itemSci2Title,
+    'projects.itemCelestiaTitle': t.projects.itemCelestiaTitle,
     'projects.itemEngTitle': t.projects.itemEngTitle,
   };
 
@@ -25,6 +26,7 @@ export function renderProjectsSection(): string {
     'projects.itemAstroM5Desc': t.projects.itemAstroM5Desc,
     'projects.itemAstroM6Desc': t.projects.itemAstroM6Desc,
     'projects.itemSci2Desc': t.projects.itemSci2Desc,
+    'projects.itemCelestiaDesc': t.projects.itemCelestiaDesc,
     'projects.itemEngDesc': t.projects.itemEngDesc,
   };
 

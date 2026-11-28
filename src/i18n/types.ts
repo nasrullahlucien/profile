@@ -120,6 +120,8 @@ export interface TranslationSchema {
     itemAstroM6Desc: string;
     itemSci2Title: string;
     itemSci2Desc: string;
+    itemCelestiaTitle: string;
+    itemCelestiaDesc: string;
     itemEngTitle: string;
     itemEngDesc: string;
   };

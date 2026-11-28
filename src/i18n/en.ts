@@ -114,7 +114,7 @@ export const en: TranslationSchema = {
   projects: {
     badge: '04 · INNOVATION',
     title: 'Virtual Labs & Media',
-    subtitle: 'Suite of browser-based simulations, educational games, and e-learning applications actively deployed',
+    subtitle: 'Suite of 9 browser-based simulations, educational games, and e-learning applications actively deployed',
     playLab: 'Launch Media',
     viewGithub: 'GitHub',
     openNewTab: 'Open in New Tab',
@@ -132,6 +132,8 @@ export const en: TranslationSchema = {
     itemAstroM6Desc: 'Comprehensive interactive e-learning lesson detailing star birth, stellar properties, luminosity, and life cycles.',
     itemSci2Title: 'Work and Power Virtual Lab',
     itemSci2Desc: 'Physics virtual laboratory simulating mechanical work, power, force vectors, and real-time interactive calculations.',
+    itemCelestiaTitle: 'CelestiaLab: 3D Celestial Sphere & Coordinate System (Grade 12)',
+    itemCelestiaDesc: 'Interactive 3D simulation web app for exploring celestial spheres and astronomical coordinates in Grade 12 Earth & Space Science.',
     itemEngTitle: 'ENGLISH TEP Master - Test Prep Web App',
     itemEngDesc: 'Full-featured web application offering interactive question banks and real-time analytics for standardized English proficiency preparation.',
   },

@@ -209,6 +209,17 @@ export const siteContent: SiteContent = {
       descriptionKey: 'projects.itemSci2Desc',
     },
     {
+      id: 'media-celestialab',
+      slug: 'CelestiaLab',
+      labUrl: 'https://nasrullahlucien.github.io/CelestiaLab/',
+      githubUrl: 'https://github.com/nasrullahlucien/CelestiaLab',
+      tags: ['ทรงกลมท้องฟ้า', 'ม.6', '3D Simulation'],
+      category: 'lab',
+      level: 'ม.6',
+      titleKey: 'projects.itemCelestiaTitle',
+      descriptionKey: 'projects.itemCelestiaDesc',
+    },
+    {
       id: 'media-eng-tep',
       slug: 'Eng',
       labUrl: 'https://nasrullahlucien.github.io/Eng/',
